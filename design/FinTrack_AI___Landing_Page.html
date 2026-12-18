@@ -1,0 +1,1145 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack AI — Smart AI Finance &amp; Expense Tracker</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2ccc260b1d121372===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FD5925',
+        'on-accent': '#1C1B1B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#858383',
+        'light-secondary': '#B02F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD5925',
+        'light-on-secondary-container': '#531200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FDF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E6',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#1C1B1B',
+        'dark-primary-container': '#111111',
+        'dark-on-primary-container': '#C4C7C7',
+        'dark-secondary': '#FFB5A0',
+        'dark-on-secondary': '#5F1500',
+        'dark-secondary-container': '#D23B01',
+        'dark-on-secondary-container': '#FFF7F5',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-on-surface': '#E5E2E1',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Floating Pill Header -->
+    <header class="sticky top-4 z-40 px-page-margin">
+      <div class="max-w-[1120px] mx-auto rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50 shadow-sm px-5 py-2.5 flex items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded-md bg-accent flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">change_history</span>
+          </span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">FinTrack AI</span>
+        </a>
+
+        <nav class="flex items-center gap-6" aria-label="Primary navigation">
+          <a href="#features" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="#comparison" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">PRO</a>
+          <a href="#widgets" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Tools</a>
+          <a href="#steps" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">How it works</a>
+          <a href="#faq" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">FAQs</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <button type="button" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 px-3.5 py-2 font-body text-label-md text-light-on-surface">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">language</span>
+            <span data-design-text-token="label-md">EN</span>
+          </button>
+          <a href="#download" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg">Download</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Band 1: Hero Section + Phone Mockup -->
+      <section class="pt-16 pb-16 px-page-margin">
+        <div class="max-w-[1120px] mx-auto flex flex-col items-center text-center gap-6">
+          <h1 class="font-headline text-display-lg text-light-on-surface max-w-2xl text-balance" data-design-text-token="display-lg">
+            Smart AI finance for solo budgets or trips, all in one place.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty" data-design-text-token="body-lg">
+            Type an expense, say it aloud, or photograph the receipt. FinTrack AI categorizes, splits, and forecasts your balance across 75 currencies—even offline.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">phone_iphone</span>
+              <span class="text-left leading-tight">
+                <span class="block text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Download on the</span>
+                <span class="block text-label-lg text-light-on-primary" data-design-text-token="label-lg">App Store</span>
+              </span>
+            </button>
+            <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">play_arrow</span>
+              <span class="text-left leading-tight">
+                <span class="block text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Get it on</span>
+                <span class="block text-label-lg text-light-on-primary" data-design-text-token="label-lg">Google Play</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Center Phone Mockup + Flanked Cards -->
+          <div class="w-full pt-8 grid grid-cols-12 items-center gap-6">
+            <!-- Left subtle peek card -->
+            <div class="col-span-3 rounded-xl bg-light-surface-container-lowest/80 border border-light-outline-variant/40 p-5 text-left shadow-sm">
+              <div class="flex items-center justify-between gap-2 pb-3">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Lisbon Weekend</span>
+                <span class="material-symbols-outlined text-label-lg text-success" aria-hidden="true">check_circle</span>
+              </div>
+              <p class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Settled · $142.80</p>
+              <p class="font-body text-label-md text-light-on-surface-variant pt-2" data-design-text-token="label-md">Last updated · Yesterday</p>
+            </div>
+
+            <!-- Main Center iPhone Frame (MagicUI-style 434px) -->
+            <div class="col-span-6 mx-auto relative w-[434px] select-none">
+              <!-- MagicUI iPhone 15 Pro Hardware SVG Frame -->
+              <svg viewBox="0 0 433 882" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto block drop-shadow-2xl" aria-hidden="true">
+                <!-- Side Hardware Buttons -->
+                <path d="M0 171C0 169.895 0.895431 169 2 169H3V201H2C0.895431 201 0 200.105 0 199V171Z" fill="#2A2A2C"></path>
+                <path d="M0 234C0 232.895 0.895431 232 2 232H3V296H2C0.895431 296 0 295.105 0 294V234Z" fill="#2A2A2C"></path>
+                <path d="M0 315C0 313.895 0.895431 313 2 313H3V377H2C0.895431 377 0 376.105 0 375V315Z" fill="#2A2A2C"></path>
+                <path d="M430 256H431C432.105 256 433 256.895 433 258V358C433 359.105 432.105 360 431 360H430V256Z" fill="#2A2A2C"></path>
+                <!-- Outer Titanium Bezel -->
+                <rect x="3" y="1" width="427" height="880" rx="70" fill="#1C1B1B" stroke="#3A3939" stroke-width="2"></rect>
+                <!-- Inner Black Glass Bezel -->
+                <rect x="11" y="9" width="411" height="864" rx="62" fill="#0E0E0E"></rect>
+                <!-- Screen Background -->
+                <rect x="21" y="19" width="391" height="844" rx="52" fill="#FFFFFF"></rect>
+              </svg>
+
+              <!-- Screen Content Overlay inside iPhone Screen -->
+              <div class="absolute inset-0 px-7 py-6 flex flex-col justify-between text-left">
+                <div class="flex flex-col gap-4">
+                  <!-- iOS Status Bar + Dynamic Island -->
+                  <div class="flex items-center justify-between px-3 pt-1">
+                    <span class="font-mono text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">19:12</span>
+                    <!-- Dynamic Island Pill -->
+                    <div class="w-28 h-7 rounded-full bg-dark-surface-container-lowest flex items-center justify-end pr-2.5 shadow-inner">
+                      <span class="w-3 h-3 rounded-full bg-dark-surface-container-high border border-dark-outline-variant/40"></span>
+                    </div>
+                    <div class="flex items-center gap-1 text-light-on-surface">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">signal_cellular_alt</span>
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">wifi</span>
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">battery_full</span>
+                    </div>
+                  </div>
+
+                  <!-- App Header -->
+                  <div class="flex items-center justify-between gap-2 px-1 pt-2">
+                    <button type="button" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low px-3.5 py-1.5 font-body text-label-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-label-lg" aria-hidden="true">contrast</span>
+                      <span data-design-text-token="label-md">Split</span>
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">expand_more</span>
+                    </button>
+                    <div class="flex items-center gap-2">
+                      <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center">
+                        <span class="material-symbols-outlined text-label-lg text-light-on-surface" aria-hidden="true">visibility</span>
+                      </span>
+                      <div class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low pr-3 pl-1 py-1">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrARWCewjRl5GX45tldDu8VpyUOX68eYzUo0Y_wQUgyWkpgJnmMzqYFU3gtPRE1fUmMUUAjkKpdZGt9BZ9wqJFlNB58OeDTIbmgT32hZ71xN1jmcUQF51AcTHOvZ8YHsRN69Wt_NUeAi8TEHugA_-n9yxRs52_bJWmgVDsrgsLOYIU5L4Df9WyJhSOVORVYNjLLeXrq9AHk6geTqiEROnsRBF6rW80hy3W6cB9qUoHPET_KrD9yWogj_F25E" alt="Maya profile" class="w-6 h-6 rounded-full object-cover" data-stitch-original-src="cf6ffe558d420a19===../../images/hero_couple_trip.jpg">
+                        <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Maya</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Greeting -->
+                  <div class="px-1 pt-1">
+                    <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Hello, Maya.</h2>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">What do you want to track today?</p>
+                  </div>
+
+                  <!-- Balance Summary Tiles -->
+                  <div class="grid grid-cols-2 gap-3 px-1">
+                    <div class="rounded-lg bg-light-surface-container-low p-3.5">
+                      <div class="flex items-center justify-between text-label-md text-light-on-surface-variant pb-1.5">
+                        <span data-design-text-token="label-md">Owed to you</span>
+                        <span class="material-symbols-outlined text-label-md" aria-hidden="true">chevron_right</span>
+                      </div>
+                      <p class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">US$ 500.10</p>
+                      <p class="font-body text-label-sm text-light-on-surface-variant pt-0.5" data-design-text-token="label-sm">3 people</p>
+                    </div>
+                    <div class="rounded-lg bg-light-surface-container-low p-3.5">
+                      <div class="flex items-center justify-between text-label-md text-light-on-surface-variant pb-1.5">
+                        <span data-design-text-token="label-md">You owe</span>
+                        <span class="material-symbols-outlined text-label-md" aria-hidden="true">chevron_right</span>
+                      </div>
+                      <p class="font-mono text-title-md text-light-on-surface-variant tabular-nums" data-design-text-token="title-md">US$ 0.00</p>
+                      <p class="font-body text-label-sm text-light-on-surface-variant pt-0.5" data-design-text-token="label-sm">0 people</p>
+                    </div>
+                  </div>
+
+                  <!-- Groups Tabs & Active Cards -->
+                  <div class="flex flex-col gap-3 px-1 pt-1">
+                    <div class="flex items-center justify-between">
+                      <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Spaces</span>
+                    </div>
+                    <div class="grid grid-cols-2 rounded-full bg-light-surface-container-low p-1">
+                      <span class="rounded-full bg-light-surface-container-lowest py-1.5 px-3 text-center font-body text-label-md text-light-on-surface shadow-sm inline-flex items-center justify-center gap-1.5">
+                        <span data-design-text-token="label-md">Open</span>
+                        <span class="w-4 h-4 rounded-full bg-accent text-on-accent text-label-sm inline-flex items-center justify-center">2</span>
+                      </span>
+                      <span class="py-1.5 px-3 text-center font-body text-label-md text-light-on-surface-variant inline-flex items-center justify-center gap-1.5">
+                        <span data-design-text-token="label-md">Archived</span>
+                        <span class="text-label-sm text-light-on-surface-variant">1</span>
+                      </span>
+                    </div>
+
+                    <!-- Active Trip Card -->
+                    <div class="rounded-lg bg-light-surface-container-low p-3.5 flex flex-col gap-2.5">
+                      <div class="flex items-center gap-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrARWCewjRl5GX45tldDu8VpyUOX68eYzUo0Y_wQUgyWkpgJnmMzqYFU3gtPRE1fUmMUUAjkKpdZGt9BZ9wqJFlNB58OeDTIbmgT32hZ71xN1jmcUQF51AcTHOvZ8YHsRN69Wt_NUeAi8TEHugA_-n9yxRs52_bJWmgVDsrgsLOYIU5L4Df9WyJhSOVORVYNjLLeXrq9AHk6geTqiEROnsRBF6rW80hy3W6cB9qUoHPET_KrD9yWogj_F25E" alt="Europe Trip 2026" class="w-11 h-11 rounded-md object-cover" data-stitch-original-src="cf6ffe558d420a19===../../images/hero_couple_trip.jpg">
+                        <div class="flex-1 min-w-0">
+                          <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Europe Trip 2026</p>
+                          <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Alex &amp; Maya</p>
+                        </div>
+                        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+                      </div>
+                      <p class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">
+                        You owe <span class="font-mono tabular-nums">$187.40</span> to Alex Rivera.
+                      </p>
+                      <div class="flex items-center gap-3 text-label-sm text-light-on-surface-variant">
+                        <span class="inline-flex items-center gap-1">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">schedule</span>
+                          <span data-design-text-token="label-sm">Today</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1 tabular-nums">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">pie_chart</span>
+                          <span data-design-text-token="label-sm">20.8%</span>
+                        </span>
+                      </div>
+                    </div>
+
+                    <!-- Second Space Card -->
+                    <div class="rounded-lg bg-light-surface-container-low p-3.5 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-3">
+                        <span class="w-10 h-10 rounded-md bg-light-surface-container-lowest flex items-center justify-center">
+                          <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">home</span>
+                        </span>
+                        <div>
+                          <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Home Expenses</p>
+                          <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Alex owes you $64.20</p>
+                        </div>
+                      </div>
+                      <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Action Pill + iOS Home Indicator -->
+                <div class="flex flex-col items-center gap-4 pb-1">
+                  <button type="button" class="inline-flex items-center gap-2 rounded-full bg-accent text-on-accent px-5 py-2.5 font-body text-label-lg shadow-md">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                    <span data-design-text-token="label-lg">New expense</span>
+                  </button>
+                  <div class="w-32 h-1 rounded-full bg-light-on-surface/80"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right subtle peek card -->
+            <div class="col-span-3 rounded-xl bg-light-surface-container-lowest/80 border border-light-outline-variant/40 p-5 text-left shadow-sm">
+              <div class="flex items-center justify-between gap-2 pb-3">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Home Groceries</span>
+                <span class="material-symbols-outlined text-label-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+              <p class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Alex owes you $64.20</p>
+              <p class="font-body text-label-md text-light-on-surface-variant pt-2" data-design-text-token="label-md">Last updated · Friday</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Band 2: 3-Step Workflow + Budgets & Voice Entry -->
+      <section id="steps" class="py-section px-page-margin">
+        <div class="max-w-[1120px] mx-auto flex flex-col gap-12">
+          <!-- 3-Step Card -->
+          <div class="flex flex-col gap-4">
+            <div class="inline-flex items-center gap-2 self-start rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50 px-3.5 py-1.5">
+              <span class="w-4 h-4 rounded-sm bg-accent inline-flex items-center justify-center text-light-on-primary">
+                <span class="material-symbols-outlined text-label-sm" aria-hidden="true">auto_awesome</span>
+              </span>
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Everything organized in <strong class="font-semibold">3 steps</strong>:</span>
+            </div>
+
+            <div class="grid grid-cols-3 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 divide-x divide-light-outline-variant/40 shadow-sm">
+              <div class="p-8 flex flex-col gap-5">
+                <span class="w-7 h-7 rounded-full bg-light-surface-container-low font-mono text-label-md text-light-on-surface flex items-center justify-center" data-design-text-token="label-md">1</span>
+                <div class="h-28 rounded-lg bg-light-surface-container-low p-4 flex items-center justify-center gap-3">
+                  <div class="rounded-md bg-accent text-on-accent px-3 py-2 text-label-md font-medium shadow-sm">Trip</div>
+                  <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 px-3 py-2 text-label-md font-medium text-light-on-surface shadow-sm">Couple</div>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-md text-light-on-surface pb-1" data-design-text-token="title-md">Create a space</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">For solo tracking, shared household bills, or your next group trip.</p>
+                </div>
+              </div>
+
+              <div class="p-8 flex flex-col gap-5">
+                <span class="w-7 h-7 rounded-full bg-light-surface-container-low font-mono text-label-md text-light-on-surface flex items-center justify-center" data-design-text-token="label-md">2</span>
+                <div class="h-28 rounded-lg bg-light-surface-container-low p-3 flex flex-col justify-center gap-2">
+                  <div class="rounded-md bg-light-surface-container-lowest px-3 py-1.5 flex items-center justify-between text-label-md shadow-sm">
+                    <span class="text-light-on-surface">Bob&#39;s Bistro</span>
+                    <span class="font-mono text-light-on-surface tabular-nums">US$ 90.00</span>
+                  </div>
+                  <div class="rounded-md bg-light-surface-container-lowest px-3 py-1.5 flex items-center justify-between text-label-md shadow-sm">
+                    <span class="text-light-on-surface">City Bakery</span>
+                    <span class="font-mono text-light-on-surface tabular-nums">US$ 60.25</span>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-md text-light-on-surface pb-1" data-design-text-token="title-md">Log each expense</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Type it, speak it to FinTrack AI, or scan the receipt in seconds.</p>
+                </div>
+              </div>
+
+              <div class="p-8 flex flex-col gap-5">
+                <span class="w-7 h-7 rounded-full bg-light-surface-container-low font-mono text-label-md text-light-on-surface flex items-center justify-center" data-design-text-token="label-md">3</span>
+                <div class="h-28 rounded-lg bg-light-surface-container-low p-4 flex items-center justify-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrARWCewjRl5GX45tldDu8VpyUOX68eYzUo0Y_wQUgyWkpgJnmMzqYFU3gtPRE1fUmMUUAjkKpdZGt9BZ9wqJFlNB58OeDTIbmgT32hZ71xN1jmcUQF51AcTHOvZ8YHsRN69Wt_NUeAi8TEHugA_-n9yxRs52_bJWmgVDsrgsLOYIU5L4Df9WyJhSOVORVYNjLLeXrq9AHk6geTqiEROnsRBF6rW80hy3W6cB9qUoHPET_KrD9yWogj_F25E" alt="Alex" class="w-11 h-11 rounded-md object-cover" data-stitch-original-src="cf6ffe558d420a19===../../images/hero_couple_trip.jpg">
+                  <span class="w-8 h-8 rounded-full bg-accent text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">sync_alt</span>
+                  </span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDv2Wmw8RNWN8e82D8s41DNQZDcd-Ft5eEsHyjS-nKyrEpIuC91UnxWN_5Jbo5a-Mmi3Qq42bMDRJVMgrzXgRnjSi1UM2UV5ll-lbvaPNPPhHnK-QVaivi6h3_m6k_K-fusv_LuhLAF5KmAowuHnQH4-uirnSe77SQAA0kfweO7PgXRwqpLjeF7MCcer3BEEvAfBc8TiBONyHi7jzg7q-WENp5PpWOfxJXzyeTMJAZFQdSHCoKwsDSrUNiWQ" alt="Maya" class="w-11 h-11 rounded-md object-cover" data-stitch-original-src="5523f5c772c106dd===../../images/voice_entry_woman.jpg">
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-md text-light-on-surface pb-1" data-design-text-token="title-md">Settle up</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">AI simplifies transfers and shows clear balances at a glance.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 Trust Chips -->
+            <div class="flex items-center justify-center gap-8 pt-2 text-label-md text-light-on-surface-variant">
+              <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+                <span data-design-text-token="label-md">75 currencies</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">wifi_off</span>
+                <span data-design-text-token="label-md">Works offline</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-md">Free to get started</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Budgets & Voice Entry 2-Col Bento -->
+          <div class="flex flex-col items-center text-center gap-4 pt-4">
+            <h2 class="font-headline text-display-md text-light-on-surface max-w-xl text-balance" data-design-text-token="display-md">
+              More control every day and on every trip.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-lg" data-design-text-token="body-lg">
+              Smart tools for organizing everyday spending and keeping travel budgets on track.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-6 items-stretch">
+            <!-- Card 1: Smart Budgets -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5">
+              <div class="rounded-lg bg-light-surface-container-low p-6 flex flex-col justify-center min-h-[240px]">
+                <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 p-5 shadow-sm flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Monthly Budget</span>
+                    <span class="font-body text-label-sm text-light-on-surface-variant rounded-full bg-light-surface-container-low px-2.5 py-1" data-design-text-token="label-sm">Dec 1–31</span>
+                  </div>
+                  <p class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">
+                    $360.40 <span class="text-light-on-surface-variant text-body-lg">/ $1,500.00</span>
+                  </p>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-full w-1/4 rounded-full bg-accent"></div>
+                  </div>
+                  <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+                    You&#39;ve used 24% of the monthly budget, averaging $120.13 per day.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">pie_chart</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Smart AI Budgets</h3>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  <strong class="font-semibold text-light-on-surface">Stay ahead of spending.</strong> Set daily, monthly, or total group limits with proactive AI pace alerts.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2: Voice Entry -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5">
+              <div class="relative rounded-lg overflow-hidden min-h-[240px]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDv2Wmw8RNWN8e82D8s41DNQZDcd-Ft5eEsHyjS-nKyrEpIuC91UnxWN_5Jbo5a-Mmi3Qq42bMDRJVMgrzXgRnjSi1UM2UV5ll-lbvaPNPPhHnK-QVaivi6h3_m6k_K-fusv_LuhLAF5KmAowuHnQH4-uirnSe77SQAA0kfweO7PgXRwqpLjeF7MCcer3BEEvAfBc8TiBONyHi7jzg7q-WENp5PpWOfxJXzyeTMJAZFQdSHCoKwsDSrUNiWQ" alt="Woman recording voice expense with FinTrack AI" class="w-full h-64 object-cover" data-stitch-original-src="5523f5c772c106dd===../../images/voice_entry_woman.jpg">
+                <div class="absolute inset-x-6 bottom-6 rounded-full bg-dark-surface/85 text-dark-on-surface px-4 py-2.5 flex items-center justify-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">graphic_eq</span>
+                  <span class="font-mono text-label-md tabular-nums" data-design-text-token="label-md">Listening · 00:04</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">mic</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Voice entry</h3>
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-body text-label-sm" data-design-text-token="label-sm">PRO</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  <strong class="font-semibold text-light-on-surface">&#34;I paid $180 at the grocery store. Split it with Alex.&#34;</strong> Done. Recorded and categorized without typing.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Band 3: 4 Core Bento Cards (Offline, Recurring, Transparency, Receipt Scanner) -->
+      <section class="py-section px-page-margin">
+        <div class="max-w-[1120px] mx-auto grid grid-cols-2 gap-6 items-stretch">
+          <!-- Works offline -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5">
+            <div class="relative rounded-lg overflow-hidden min-h-[240px]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTsbWEXoKBN2aJ6iKh2ft0iL6kVAvEzYM4rioxCeuNm0mzsOWg-Z7QZVxt6sN6SA7woig3yWmCmOsac-wr-FYOdUuRnwaI6A1Sdt74UQTR3zYDJez0CCDt2tbc-8j8AyHMNzIj__X1JlijI8KNVgN--ihp7gCEtoKkc58fZmGfQlMzy37BVeo2mbO-to3I5N-RZpjl5uOSH9RGCQqAgWKThUUcaWNkTo7HOcBS6YiSrJIG6NZz6sfKVrtdJFAW9VRbuA" alt="Travelers hiking on a mountain ridge" class="w-full h-64 object-cover" data-stitch-original-src="dd8be642df634d66===../../images/offline_hiking_mountain.jpg">
+              <div class="absolute top-6 inset-x-8 rounded-lg bg-light-surface-container-lowest/95 px-4 py-3 shadow-md flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-full bg-accent text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+                  </span>
+                  <div>
+                    <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Food</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">You paid $200.50</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <p class="font-body text-label-sm text-success" data-design-text-token="label-sm">Lent</p>
+                  <p class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">$100.25</p>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">wifi_off</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Works offline</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <strong class="font-semibold text-light-on-surface">On the plane, on the road, or anywhere without signal.</strong> Log expenses as usual and FinTrack AI syncs automatically when you reconnect.
+              </p>
+            </div>
+          </article>
+
+          <!-- Recurring & installments -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5">
+            <div class="rounded-lg bg-light-surface-container-low p-6 flex flex-col justify-center gap-3 min-h-[240px]">
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 px-4 py-3 flex items-center justify-between shadow-sm">
+                <div class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-full bg-accent text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">home</span>
+                  </span>
+                  <div>
+                    <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Airbnb Lisbon</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Installment · 1 of 4</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Sat 2</span>
+              </div>
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 px-4 py-3 flex items-center justify-between shadow-sm">
+                <div class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">apartment</span>
+                  </span>
+                  <div>
+                    <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Rent</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Monthly recurring</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Tue 5</span>
+              </div>
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 px-4 py-3 flex items-center justify-between shadow-sm">
+                <div class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">subscriptions</span>
+                  </span>
+                  <div>
+                    <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Cloud Workspace</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Monthly recurring</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Mon 18</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">autorenew</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Recurring &amp; installments</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <strong class="font-semibold text-light-on-surface">Rent, utilities, subscriptions, and installments.</strong> Set it up once and let FinTrack AI record it automatically every month.
+              </p>
+            </div>
+          </article>
+
+          <!-- Full transparency -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5">
+            <div class="rounded-lg bg-light-surface-container-low p-6 flex flex-col justify-center min-h-[240px]">
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 p-5 shadow-sm flex flex-col gap-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">edit</span>
+                    <div>
+                      <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Alex R. · Today, 10:01</p>
+                      <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Edited the title: HBO → Netflix</p>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-label-lg text-light-on-surface-variant" aria-hidden="true">lock</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">attach_money</span>
+                  <div>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Alex R. · Today, 10:00</p>
+                    <p class="font-body text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Edited the amount: $18 → $42</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">add_circle</span>
+                  <div>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">You · Today, 8:00</p>
+                    <p class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Added the expense: HBO</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">verified_user</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Full transparency</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <strong class="font-semibold text-light-on-surface">See who created, edited, or deleted an expense.</strong> Every change is logged with date and timestamp.
+              </p>
+            </div>
+          </article>
+
+          <!-- Receipt scanner -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5">
+            <div class="relative rounded-lg overflow-hidden min-h-[240px]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA66UiXn9sFjCTydu6zsDrwenOYSQmxfjHUv6afSv2irKXGa1WtYGONUMoa539ZigvqWAA88l316unxFfYVpVfYl3Hl7oUxAud21zndgjEu8hFxxotNTRhB73Zg3NKS7GivRZh0tzRJvQ0_WVBjoJMyUuGxushGkCEtNTs1sPRkQq6CMA4jQcnaFkYaWa4YRhRAkBELEhC3USfa8UA91J8UxJvxPLLqlsqHnrYUaG9ExxWIOKHuk3rxQiXAt_gNJw" alt="Hands scanning a cafe receipt with FinTrack AI" class="w-full h-64 object-cover" data-stitch-original-src="6317e45eede26bbd===../../images/receipt_scanner_hands.jpg">
+              <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div class="w-36 h-44 border-2 border-dark-primary/80 rounded-md"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">receipt_long</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">AI Receipt scanner</h3>
+                <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-body text-label-sm" data-design-text-token="label-sm">PRO</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <strong class="font-semibold text-light-on-surface">Photograph any receipt from groceries, cafes, or hotels.</strong> FinTrack AI extracts line items, tax, and date automatically.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Band 4: 12-Feature Grid + Widgets Section -->
+      <section id="features" class="py-section px-page-margin">
+        <div class="max-w-[1120px] mx-auto flex flex-col gap-10">
+          <div class="flex flex-col items-center text-center gap-3">
+            <h2 class="font-headline text-display-md text-light-on-surface max-w-lg text-balance" data-design-text-token="display-md">
+              Features that simplify every expense.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Get more control over personal, household, and travel finances.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 overflow-hidden">
+            <div class="grid grid-cols-3 divide-x divide-y divide-light-outline-variant/40">
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">upload</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Import from Splitwise</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bring over your groups and full history. Pick up right where you left off.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">percent</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Split your way</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Split equally, by income percentage, or fixed amount. Let FinTrack AI do the math.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">currency_exchange</span>
+                <div class="flex items-center gap-2">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Convert currencies</h3>
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-body text-label-sm" data-design-text-token="label-sm">PRO</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Automatically convert travel expenses and track balances in your home currency.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">shield</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Encrypted data</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">End-to-end encryption and restricted access. Only you see what is yours.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">fingerprint</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Biometric lock</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Face ID or fingerprint to open the app for extra privacy on shared devices.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">notifications</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Smart notifications</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Send friendly reminders and skip awkward payment requests in group chats.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">note_alt</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Group notes</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Attach notes and agreements to each expense so context never gets lost.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">call_split</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Simplify settlements</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Make fewer transfers at the end of the trip. AI finds the simplest settlement path.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">sell</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Automatic categories</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Groceries, rent, dining, and flights automatically sort into the right category.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">calculate</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Built-in calculator</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Do all quick math right inside the entry sheet without switching apps.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">download</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Export to CSV</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Download your full transaction history anytime in spreadsheet-ready CSV.</p>
+              </div>
+              <div class="p-7 flex flex-col gap-2.5">
+                <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">insights</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">AI Insights</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">See group and personal overviews with monthly trends and anomaly alerts.</p>
+              </div>
+            </div>
+
+            <!-- Widgets Row inside same container -->
+            <div id="widgets" class="border-t border-light-outline-variant/40 grid grid-cols-12 items-center gap-8 p-10 bg-light-surface-container-low/40">
+              <div class="col-span-6 flex justify-center">
+                <div class="w-full max-w-[360px] rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-5 shadow-md flex flex-col gap-4">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2.5">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrARWCewjRl5GX45tldDu8VpyUOX68eYzUo0Y_wQUgyWkpgJnmMzqYFU3gtPRE1fUmMUUAjkKpdZGt9BZ9wqJFlNB58OeDTIbmgT32hZ71xN1jmcUQF51AcTHOvZ8YHsRN69Wt_NUeAi8TEHugA_-n9yxRs52_bJWmgVDsrgsLOYIU5L4Df9WyJhSOVORVYNjLLeXrq9AHk6geTqiEROnsRBF6rW80hy3W6cB9qUoHPET_KrD9yWogj_F25E" alt="Rio de Janeiro" class="w-9 h-9 rounded-md object-cover" data-stitch-original-src="cf6ffe558d420a19===../../images/hero_couple_trip.jpg">
+                      <div>
+                        <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Space</p>
+                        <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Rio de Janeiro</p>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">mic</span>
+                      </span>
+                      <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">document_scanner</span>
+                      </span>
+                      <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">add</span>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="rounded-lg bg-light-surface-container-low p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between text-label-sm text-light-on-surface-variant">
+                      <span data-design-text-token="label-sm">Budget · Monthly</span>
+                      <span data-design-text-token="label-sm">Dec 1–31</span>
+                    </div>
+                    <p class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">
+                      $2,815.30 <span class="text-body-md text-light-on-surface-variant">/ $7,500.00</span>
+                    </p>
+                    <div class="w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+                      <div class="h-full w-2/5 rounded-full bg-accent"></div>
+                    </div>
+                    <p class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+                      Used 37.54%, average of $190.33 per day.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-span-6 flex flex-col gap-3">
+                <div class="inline-flex items-center gap-2">
+                  <span class="w-6 h-6 rounded-sm bg-accent text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">widgets</span>
+                  </span>
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Widgets</span>
+                </div>
+                <h3 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                  Full control right on your home screen.
+                </h3>
+                <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                  Track live group balances, recent expenses, and AI budget pace without even opening the app.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Band 5: Comparison Table -->
+      <section id="comparison" class="py-section px-page-margin">
+        <div class="max-w-[1120px] mx-auto flex flex-col gap-8 items-center">
+          <div class="text-center flex flex-col gap-3 max-w-2xl">
+            <h2 class="font-headline text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Why people are switching to FinTrack AI.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Import your history and unlock AI budgets, currency conversion, voice entry, and receipt scanning.
+            </p>
+          </div>
+
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 overflow-hidden shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/40">
+                  <th scope="col" class="p-6 font-body text-label-lg text-light-on-surface-variant w-2/5">
+                    <span data-design-text-token="label-lg">Features</span>
+                  </th>
+                  <th scope="col" class="p-6 bg-dark-surface text-dark-on-surface w-1/3">
+                    <div class="flex items-center justify-between gap-2">
+                      <div class="flex items-center gap-2.5">
+                        <span class="w-7 h-7 rounded-sm bg-accent text-light-on-primary flex items-center justify-center">
+                          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">change_history</span>
+                        </span>
+                        <div>
+                          <span class="block font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">FinTrack AI</span>
+                          <span class="block font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">2026</span>
+                        </div>
+                      </div>
+                      <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-body text-label-sm text-dark-on-surface" data-design-text-token="label-sm">More features</span>
+                    </div>
+                  </th>
+                  <th scope="col" class="p-6 font-body text-title-md text-light-on-surface w-1/4">
+                    <span class="block" data-design-text-token="title-md">Legacy Apps</span>
+                    <span class="block font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2026</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/40">
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt</span>
+                      <span data-design-text-token="body-md">Expenses per day</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface font-body text-body-md">
+                    <span class="inline-flex items-center gap-2 font-mono tabular-nums">
+                      <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                      <span data-design-text-token="body-md">Unlimited (8 AI free)</span>
+                    </span>
+                  </td>
+                  <td class="p-5 font-mono text-body-md text-light-on-surface-variant tabular-nums">
+                    <span data-design-text-token="body-md">4</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">calculate</span>
+                      <span data-design-text-token="body-md">Built-in calculator</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface font-body text-body-md">
+                    <span class="inline-flex items-center gap-2">
+                      <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                      <span data-design-text-token="body-md">Yes</span>
+                    </span>
+                  </td>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span data-design-text-token="body-md">Unavailable</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">percent</span>
+                      <span data-design-text-token="body-md">Default group split</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface font-body text-body-md">
+                    <span class="inline-flex items-center gap-2">
+                      <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                      <span data-design-text-token="body-md">Free</span>
+                    </span>
+                  </td>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span data-design-text-token="body-md">Pro plan</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+                      <span data-design-text-token="body-md">AI Receipt scanning</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface font-body text-body-md">
+                    <span class="inline-flex items-center gap-2">
+                      <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                      <span data-design-text-token="body-md">PRO plan (4 free)</span>
+                    </span>
+                  </td>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span data-design-text-token="body-md">Pro plan</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">mic</span>
+                      <span data-design-text-token="body-md">Voice entry</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface font-body text-body-md">
+                    <span class="inline-flex items-center gap-2">
+                      <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                      <span data-design-text-token="body-md">PRO plan (4 free)</span>
+                    </span>
+                  </td>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span data-design-text-token="body-md">Unavailable</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">pie_chart</span>
+                      <span data-design-text-token="body-md">Smart AI budgets</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface font-body text-body-md">
+                    <span class="inline-flex items-center gap-2">
+                      <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                      <span data-design-text-token="body-md">Total, monthly &amp; daily</span>
+                    </span>
+                  </td>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span data-design-text-token="body-md">Unavailable</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">widgets</span>
+                      <span data-design-text-token="body-md">Home screen widgets</span>
+                    </span>
+                  </td>
+                  <td class="p-5 bg-dark-surface text-dark-on-surface">
+                    <div class="flex flex-col gap-3">
+                      <span class="inline-flex items-center gap-2 font-body text-body-md">
+                        <span class="material-symbols-outlined text-title-md text-dark-on-surface" aria-hidden="true">check</span>
+                        <span data-design-text-token="body-md">Yes</span>
+                      </span>
+                      <a href="#download" class="mt-2 inline-flex items-center justify-center rounded-full bg-dark-primary text-dark-on-primary py-3 px-6 font-body text-label-lg text-center">
+                        <span data-design-text-token="label-lg">Download free</span>
+                      </a>
+                      <span class="text-center font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Your space ready in 2 minutes</span>
+                    </div>
+                  </td>
+                  <td class="p-5 font-body text-body-md text-light-on-surface-variant align-top">
+                    <span data-design-text-token="body-md">Unavailable</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Band 6: Dark FAQ Section -->
+      <section id="faq" class="bg-dark-surface text-dark-on-surface py-16 px-page-margin">
+        <div class="max-w-[1120px] mx-auto grid grid-cols-12 gap-12">
+          <div class="col-span-5 flex flex-col gap-3">
+            <span class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">FAQ</span>
+            <h2 class="font-headline text-display-md text-dark-on-surface text-balance" data-design-text-token="display-md">
+              Some frequently asked questions.
+            </h2>
+          </div>
+
+          <div class="col-span-7 divide-y divide-dark-outline-variant/60 border-t border-b border-dark-outline-variant/60">
+            <details open class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-dark-on-surface">
+                <span data-design-text-token="title-md">What is the FinTrack AI app?</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+              </summary>
+              <div class="pt-3 pr-8">
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  FinTrack AI is an intelligent app for recording, categorizing, and splitting expenses for individuals, couples, trips, and groups. Log via text, voice, or receipt scan while AI keeps every budget and balance up to date.
+                </p>
+              </div>
+            </details>
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-dark-on-surface">
+                <span data-design-text-token="title-md">Is the app free?</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+              </summary>
+              <div class="pt-3 pr-8">
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Yes! Core tracking, unlimited spaces, and 4 free AI receipt/voice logs are included for free on iOS and Android.
+                </p>
+              </div>
+            </details>
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-dark-on-surface">
+                <span data-design-text-token="title-md">Can I log expenses without internet while traveling?</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+              </summary>
+              <div class="pt-3 pr-8">
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Yes. Everything works offline and syncs automatically as soon as your device reconnects.
+                </p>
+              </div>
+            </details>
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-dark-on-surface">
+                <span data-design-text-token="title-md">Does everyone in the group need to download the app?</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+              </summary>
+              <div class="pt-3 pr-8">
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  No. You can add members by name and share a clean read-only summary link anytime.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Band 7: Bottom Download CTA Card -->
+      <section id="download" class="bg-dark-surface py-16 px-page-margin">
+        <div class="max-w-[1120px] mx-auto rounded-xl bg-light-surface-container-lowest overflow-hidden grid grid-cols-12 items-stretch shadow-lg">
+          <div class="col-span-6 p-12 flex flex-col justify-between gap-8">
+            <span class="w-11 h-11 rounded-md bg-accent text-light-on-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">change_history</span>
+            </span>
+            <div class="flex flex-col gap-3">
+              <h2 class="font-headline text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                Your next trip or month, without the mental math.
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                Download for free and create your first FinTrack AI space in under 2 minutes.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" class="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-body text-label-lg">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">phone_iphone</span>
+                <span class="text-left leading-tight">
+                  <span class="block text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Download on the</span>
+                  <span class="block text-label-lg" data-design-text-token="label-lg">App Store</span>
+                </span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-body text-label-lg">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">play_arrow</span>
+                <span class="text-left leading-tight">
+                  <span class="block text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Get it on</span>
+                  <span class="block text-label-lg" data-design-text-token="label-lg">Google Play</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-span-6 relative min-h-[380px] flex items-center justify-center p-8">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHU7clH9YO-774f86CiYed8DqWicU9NqmqnNkHv10k_7eX3c_0Q0dcwiskevstxdph1r_gghdtqw_OEwT7617igzHeKEhoZKIKUWaniDSWPudKp7cRDySyhpgFNsjraqEgR62Tc6AUxODuL40rVozDndrTCNHz3HLSgQvEQC0rjEEKwwZQ6XyZyEnW7zuCw83dq7EtxLE5GGz3XVq0dgvKw_XgXLE1Zy_6emMl5gOOiEF43_W8Usy0vAgw" alt="Dark slate stone backdrop" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="04c613cc8360588c===../../images/cta_stone_texture.jpg">
+            <div class="relative z-10 w-64 rounded-xl bg-dark-surface p-2.5 shadow-2xl border border-dark-outline-variant rotate-6">
+              <div class="rounded-lg bg-light-surface-container-lowest p-4 flex flex-col gap-3">
+                <div class="relative h-24 rounded-lg overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrARWCewjRl5GX45tldDu8VpyUOX68eYzUo0Y_wQUgyWkpgJnmMzqYFU3gtPRE1fUmMUUAjkKpdZGt9BZ9wqJFlNB58OeDTIbmgT32hZ71xN1jmcUQF51AcTHOvZ8YHsRN69Wt_NUeAi8TEHugA_-n9yxRs52_bJWmgVDsrgsLOYIU5L4Df9WyJhSOVORVYNjLLeXrq9AHk6geTqiEROnsRBF6rW80hy3W6cB9qUoHPET_KrD9yWogj_F25E" alt="Home Group" class="w-full h-full object-cover" data-stitch-original-src="cf6ffe558d420a19===../../images/hero_couple_trip.jpg">
+                  <div class="absolute inset-0 bg-dark-surface/40 p-3 flex items-end">
+                    <span class="font-headline text-title-md text-dark-primary" data-design-text-token="title-md">Home Group</span>
+                  </div>
+                </div>
+                <div class="rounded-lg bg-dark-surface text-dark-on-surface p-3.5 flex flex-col gap-1">
+                  <span class="font-body text-label-sm text-accent" data-design-text-token="label-sm">AI Insights</span>
+                  <span class="font-mono text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">$3,250.05</span>
+                  <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Dining &amp; travel were your top categories this month.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Dark Footer -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant/40 pt-14 pb-10 px-page-margin">
+      <div class="max-w-[1120px] mx-auto flex flex-col gap-10">
+        <div class="grid grid-cols-12 gap-8">
+          <div class="col-span-4 flex flex-col gap-3">
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-sm bg-accent text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">change_history</span>
+              </span>
+              <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">FinTrack AI</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-xs" data-design-text-token="body-md">
+              The simplest way to track personal budgets, scan receipts with AI, and settle shared travel expenses.
+            </p>
+          </div>
+
+          <div class="col-span-2 flex flex-col gap-2.5">
+            <h3 class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">FinTrack AI</h3>
+            <a href="#features" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Features</a>
+            <a href="#download" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">iOS App</a>
+            <a href="#download" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Android App</a>
+            <a href="#comparison" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface inline-flex items-center gap-1.5">
+              <span>FinTrack AI</span>
+              <span class="px-1.5 py-0.5 rounded-sm bg-accent text-on-accent text-label-sm">PRO</span>
+            </a>
+            <a href="#faq" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">FAQs</a>
+          </div>
+
+          <div class="col-span-2 flex flex-col gap-2.5">
+            <h3 class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Use cases</h3>
+            <a href="#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For couples</a>
+            <a href="#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For travel &amp; trips</a>
+            <a href="#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For solo budgets</a>
+            <a href="#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For events</a>
+          </div>
+
+          <div class="col-span-2 flex flex-col gap-3">
+            <h3 class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Contact</h3>
+            <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">hello@fintrack.ai</span>
+            <h3 class="font-body text-label-lg text-dark-on-surface pt-2" data-design-text-token="label-lg">Follow us</h3>
+            <div class="flex items-center gap-2">
+              <span class="w-9 h-9 rounded-full border border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              </span>
+              <span class="w-9 h-9 rounded-full border border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">alternate_email</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="col-span-2 flex justify-end items-start">
+            <button type="button" class="inline-flex items-center gap-2 rounded-full border border-dark-outline-variant px-4 py-2 font-body text-label-md text-dark-on-surface">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">language</span>
+              <span data-design-text-token="label-md">English</span>
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">expand_more</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="border-t border-dark-outline-variant/40 pt-6 flex items-center justify-between text-label-md text-dark-on-surface-variant">
+          <span data-design-text-token="label-md">Ask your AI about FinTrack AI</span>
+          <span data-design-text-token="label-md">© 2026 FinTrack AI. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

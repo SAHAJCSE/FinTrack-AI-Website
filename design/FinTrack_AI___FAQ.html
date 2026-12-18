@@ -1,0 +1,563 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack AI — Frequently Asked Questions</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2ccc260b1d121372===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FD5925',
+        'on-accent': '#1C1B1B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#858383',
+        'light-secondary': '#B02F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD5925',
+        'light-on-secondary-container': '#531200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FDF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E6',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#1C1B1B',
+        'dark-primary-container': '#111111',
+        'dark-on-primary-container': '#C4C7C7',
+        'dark-secondary': '#FFB5A0',
+        'dark-on-secondary': '#5F1500',
+        'dark-secondary-container': '#D23B01',
+        'dark-on-secondary-container': '#FFF7F5',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-on-surface': '#E5E2E1',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Floating Pill Header -->
+    <header class="sticky top-4 z-40 px-page-margin">
+      <div class="max-w-[1120px] mx-auto rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50 shadow-sm px-5 py-2.5 flex items-center justify-between gap-4">
+        <a href="../fintrack-landing/Landing.html" class="flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded-md bg-accent flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">change_history</span>
+          </span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">FinTrack AI</span>
+        </a>
+
+        <nav class="flex items-center gap-6" aria-label="Primary navigation">
+          <a href="../fintrack-landing/Landing.html#features" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="../fintrack-landing/Landing.html#comparison" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">PRO</a>
+          <a href="../fintrack-landing/Landing.html#widgets" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Tools</a>
+          <a href="../fintrack-landing/Landing.html#steps" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">How it works</a>
+          <a href="#faq-top" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">FAQs</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <button type="button" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 px-3.5 py-2 font-body text-label-md text-light-on-surface">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">language</span>
+            <span data-design-text-token="label-md">EN</span>
+          </button>
+          <a href="../fintrack-landing/Landing.html#download" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg">Download</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="faq-top" class="flex-1 py-16 px-page-margin">
+      <div class="max-w-[1120px] mx-auto flex flex-col gap-12">
+
+        <!-- FAQ Hero Title -->
+        <div class="flex flex-col items-center text-center gap-4">
+          <span class="font-body text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">FAQ</span>
+          <h1 class="font-headline text-display-md text-light-on-surface max-w-2xl text-balance" data-design-text-token="display-md">
+            Frequently asked questions about FinTrack AI
+          </h1>
+          <div class="inline-flex items-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant/40 px-4 py-1.5">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Last updated — December 18, 2026</span>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills + Search -->
+        <div class="flex items-center justify-between gap-4 border-b border-light-outline-variant/40 pb-6">
+          <div class="flex items-center gap-2 flex-wrap" id="faq-tabs">
+            <button type="button" data-filter="all" class="faq-tab rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">All</span>
+            </button>
+            <button type="button" data-filter="about" class="faq-tab rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low px-4 py-2 font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">About FinTrack AI</span>
+            </button>
+            <button type="button" data-filter="getting-started" class="faq-tab rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low px-4 py-2 font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Getting started</span>
+            </button>
+            <button type="button" data-filter="splitting" class="faq-tab rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low px-4 py-2 font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Splitting &amp; AI</span>
+            </button>
+            <button type="button" data-filter="currencies" class="faq-tab rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low px-4 py-2 font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Currencies &amp; security</span>
+            </button>
+          </div>
+
+          <label class="relative flex items-center">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input id="faq-search" type="search" placeholder="Search" aria-label="Search FAQs" class="w-48 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 pl-10 pr-4 py-2 font-body text-label-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary">
+          </label>
+        </div>
+
+        <!-- 2-Column Content + Sticky Dark Download Card -->
+        <div class="grid grid-cols-12 gap-12 items-start">
+
+          <!-- Left Column: Categorized Accordions -->
+          <div class="col-span-8 flex flex-col gap-12" id="faq-sections">
+
+            <!-- Group 1: About FinTrack AI -->
+            <section class="faq-group flex flex-col gap-4" data-category="about">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">About FinTrack AI</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant pt-1" data-design-text-token="body-md">The basics about the app and who it&#39;s for.</p>
+              </div>
+              <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="divide-y divide-light-outline-variant/50 border-t border-b border-light-outline-variant/50">
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">What is FinTrack AI?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      FinTrack AI is a personal and shared finance tracker powered by AI voice logging, receipt scanning, and automated budget forecasting.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Is FinTrack AI free?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Yes. Core expense tracking, group splitting, and 4 free AI voice or receipt scans are included at no cost.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Is FinTrack AI an alternative to Splitwise?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Yes—with no 4-expense daily cap, built-in AI receipt scanning, voice entry, offline mode, and one-tap Splitwise history import.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Does the app work on iPhone and Android?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+                      Yes. FinTrack AI is available natively on both iOS (App Store) and Android (Google Play) with real-time cloud sync.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">What languages is FinTrack AI available in?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+                      FinTrack AI supports English, Spanish, Portuguese, French, German, Italian, and Japanese—including voice entry.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Group 2: Getting started -->
+            <section class="faq-group flex flex-col gap-4" data-category="getting-started">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Getting started</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant pt-1" data-design-text-token="body-md">How to start using the app in a few minutes.</p>
+              </div>
+              <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="divide-y divide-light-outline-variant/50 border-t border-b border-light-outline-variant/50">
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">How do I create a FinTrack AI account?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Download the app and sign in with Apple, Google, or email—your first budget space takes under 2 minutes.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Do I need a credit card to start?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      No credit card is required to start tracking expenses or try AI receipt and voice logging.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">How do I import my expenses from Splitwise?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Export your Splitwise CSV or connect via Settings → Import History, and FinTrack AI maps your groups and balances automatically.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">How do I add people to a space?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Tap &#34;Invite&#34; inside any space to share a join link, or add participants by name even before they install the app.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Group 3: Splitting & AI -->
+            <section class="faq-group flex flex-col gap-4" data-category="splitting">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Splitting &amp; AI logging</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant pt-1" data-design-text-token="body-md">How AI categorization, receipt scanning, and splitting work in practice.</p>
+              </div>
+              <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="divide-y divide-light-outline-variant/50 border-t border-b border-light-outline-variant/50">
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Can I log expenses by voice or by photo of the receipt?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Yes. Speak naturally (&#34;Dinner at Luca&#39;s $84 split equally&#34;) or snap a receipt—FinTrack AI extracts the merchant, amount, currency, and category automatically.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Can I split a bill into unequal parts?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Yes. Choose equal split, exact dollar amounts, percentages, or shares for every expense.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Can I add recurring and installment expenses?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Yes. Set monthly bills like rent and subscriptions, or multi-month installments (e.g., 1 of 4), and FinTrack AI schedules them automatically.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+            <!-- Group 4: Currencies & security -->
+            <section class="faq-group flex flex-col gap-4" data-category="currencies">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Currencies &amp; security</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant pt-1" data-design-text-token="body-md">Multi-currency travel rates, encryption, and offline sync.</p>
+              </div>
+              <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="divide-y divide-light-outline-variant/50 border-t border-b border-light-outline-variant/50">
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">How many currencies does FinTrack AI support?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      75 currencies with automatic exchange-rate conversion into your preferred home currency.
+                    </p>
+                  </div>
+                </details>
+                <details class="group py-4 faq-item">
+                  <summary class="flex items-center gap-3 cursor-pointer list-none font-body text-title-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                    <span data-design-text-token="title-md">Is my financial data encrypted?</span>
+                  </summary>
+                  <div class="pt-3 pl-8">
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                      Yes. All records are encrypted in transit and at rest, and you can enable Face ID or biometric app lock.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- Right Column: Sticky Dark Download Card -->
+          <aside class="col-span-4 sticky top-24">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-dark-surface text-dark-on-surface p-8 flex flex-col items-center text-center gap-5 shadow-lg">
+              <span class="w-12 h-12 rounded-md bg-light-surface-container-lowest flex items-center justify-center shadow-sm">
+                <span class="w-8 h-8 rounded-sm bg-accent text-light-on-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">change_history</span>
+                </span>
+              </span>
+              <header class="flex flex-col items-center gap-2">
+                <h3 class="font-headline text-headline-md text-dark-on-surface text-balance" data-design-text-token="headline-md">
+                  Have total control over your finances
+                </h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Perfect for solo budgets, couples, trips, or any group.
+                </p>
+              </header>
+              <footer class="w-full flex flex-col items-center gap-3 pt-2">
+                <a href="../fintrack-landing/Landing.html#download" class="w-full rounded-full bg-dark-primary text-dark-on-primary py-3 px-6 font-body text-label-lg text-center transition-colors duration-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Download</span>
+                </a>
+                <div class="flex items-center justify-center gap-2 text-dark-on-surface-variant">
+                  <span class="inline-flex items-center gap-1 rounded-full bg-dark-surface-container px-2.5 py-1">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">phone_iphone</span>
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">android</span>
+                  </span>
+                  <span class="font-body text-label-sm text-dark-on-surface-variant text-left" data-design-text-token="label-sm">
+                    Free for iOS and Android.
+                  </span>
+                </div>
+              </footer>
+            </article>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Dark Footer -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant/40 pt-14 pb-10 px-page-margin">
+      <div class="max-w-[1120px] mx-auto flex flex-col gap-10">
+        <div class="grid grid-cols-12 gap-8">
+          <div class="col-span-4 flex flex-col gap-3">
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-sm bg-accent text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">change_history</span>
+              </span>
+              <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">FinTrack AI</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-xs" data-design-text-token="body-md">
+              The simplest way to track personal budgets, scan receipts with AI, and settle shared travel expenses.
+            </p>
+          </div>
+
+          <div class="col-span-2 flex flex-col gap-2.5">
+            <h3 class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">FinTrack AI</h3>
+            <a href="../fintrack-landing/Landing.html#features" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Features</a>
+            <a href="../fintrack-landing/Landing.html#download" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">iOS App</a>
+            <a href="../fintrack-landing/Landing.html#download" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Android App</a>
+            <a href="../fintrack-landing/Landing.html#comparison" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface inline-flex items-center gap-1.5">
+              <span>FinTrack AI</span>
+              <span class="px-1.5 py-0.5 rounded-sm bg-accent text-on-accent text-label-sm">PRO</span>
+            </a>
+            <a href="#faq-top" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">FAQs</a>
+          </div>
+
+          <div class="col-span-2 flex flex-col gap-2.5">
+            <h3 class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Use cases</h3>
+            <a href="../fintrack-landing/Landing.html#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For couples</a>
+            <a href="../fintrack-landing/Landing.html#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For travel &amp; trips</a>
+            <a href="../fintrack-landing/Landing.html#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For solo budgets</a>
+            <a href="../fintrack-landing/Landing.html#steps" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">For events</a>
+          </div>
+
+          <div class="col-span-2 flex flex-col gap-3">
+            <h3 class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Contact</h3>
+            <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">hello@fintrack.ai</span>
+            <h3 class="font-body text-label-lg text-dark-on-surface pt-2" data-design-text-token="label-lg">Follow us</h3>
+            <div class="flex items-center gap-2">
+              <span class="w-9 h-9 rounded-full border border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              </span>
+              <span class="w-9 h-9 rounded-full border border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">alternate_email</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="col-span-2 flex justify-end items-start">
+            <button type="button" class="inline-flex items-center gap-2 rounded-full border border-dark-outline-variant px-4 py-2 font-body text-label-md text-dark-on-surface">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">language</span>
+              <span data-design-text-token="label-md">English</span>
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">expand_more</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="border-t border-dark-outline-variant/40 pt-6 flex items-center justify-between text-label-md text-dark-on-surface-variant">
+          <span data-design-text-token="label-md">Ask your AI about FinTrack AI</span>
+          <span data-design-text-token="label-md">© 2026 FinTrack AI. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.faq-tab');
+      const groups = document.querySelectorAll('.faq-group');
+      const searchInput = document.getElementById('faq-search');
+      let activeFilter = 'all';
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        groups.forEach((group) => {
+          const matchesCat = activeFilter === 'all' || group.dataset.category === activeFilter;
+          const items = group.querySelectorAll('.faq-item');
+          let visibleCount = 0;
+
+          items.forEach((item) => {
+            const text = item.textContent.toLowerCase();
+            const matchesQuery = !query || text.includes(query);
+            if (matchesCat && matchesQuery) {
+              item.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+
+          if (visibleCount > 0) {
+            group.classList.remove('hidden');
+          } else {
+            group.classList.add('hidden');
+          }
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeFilter = tab.dataset.filter;
+          tabs.forEach((t) => {
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('bg-transparent', 'text-light-on-surface-variant');
+          });
+          tab.classList.remove('bg-transparent', 'text-light-on-surface-variant');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          applyFilters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+    })();
+  </script>
+
+
+</body></html>

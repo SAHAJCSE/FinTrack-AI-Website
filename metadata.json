@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack AI",
+  "description": "Smart AI finance for solo budgets or trips, all in one place. Categorize expenses by text, voice, or receipt scan across 75 currencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
