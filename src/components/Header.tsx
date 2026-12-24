@@ -11,7 +11,13 @@ import {
   useShouldReduceMotion,
   useTempoTransition,
 } from '@animate-ui/react/utils/motion';
-import { LanguageCode, LOCALIZED_HERO_COPY, PageView } from '../data/fintrackData';
+import {
+  LanguageCode,
+  LOCALIZED_HERO_COPY,
+  PageView,
+  SUPPORTED_LANGUAGES,
+} from '../data/fintrackData';
+import { BrandLogo } from './BrandLogo';
 
 interface HeaderProps {
   activePage: PageView;
@@ -21,11 +27,7 @@ interface HeaderProps {
   onOpenDownload: () => void;
 }
 
-const LANGUAGES: { code: LanguageCode; label: string }[] = [
-  { code: 'EN', label: 'English' },
-  { code: 'ES', label: 'Español' },
-  { code: 'PT', label: 'Português' },
-];
+const LANGUAGES = SUPPORTED_LANGUAGES;
 
 export const Header: React.FC<HeaderProps> = ({
   activePage,
@@ -119,13 +121,10 @@ export const Header: React.FC<HeaderProps> = ({
             onClick={() => handleNavClick('landing', 'top')}
             className="flex items-center gap-2 sm:gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-full pr-1 cursor-pointer"
           >
-            <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-md bg-dark-surface p-1 flex items-center justify-center shrink-0">
-              <img
-                src="/assets/aistudio/Futuristic_Fintech_Monojgram_Logo-Photoroom_89cb0c11.png"
-                alt="FinTrack AI logo"
-                className="w-full h-full object-contain"
-              />
-            </span>
+            <BrandLogo
+              surface="light"
+              className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg"
+            />
             <span className="font-headline text-label-lg sm:text-title-md text-light-on-surface whitespace-nowrap">
               FinTrack AI
             </span>
@@ -191,7 +190,7 @@ export const Header: React.FC<HeaderProps> = ({
                     }}
                     exit={{ ...menuHidden, transition: menuTiming }}
                     style={{ transformOrigin: 'top right' }}
-                    className="absolute right-0 mt-2 w-40 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-lg py-1.5 z-50"
+                    className="absolute right-0 mt-2 w-44 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-lg py-1.5 z-50"
                   >
                     {LANGUAGES.map((item) => (
                       <button
@@ -277,13 +276,10 @@ export const Header: React.FC<HeaderProps> = ({
                     onClick={() => handleNavClick('landing', 'top')}
                     className="flex items-center gap-2.5 text-left cursor-pointer"
                   >
-                    <span className="w-8 h-8 rounded-md bg-dark-surface p-1 flex items-center justify-center shrink-0">
-                      <img
-                        src="/assets/aistudio/Futuristic_Fintech_Monojgram_Logo-Photoroom_89cb0c11.png"
-                        alt="FinTrack AI logo"
-                        className="w-full h-full object-contain"
-                      />
-                    </span>
+                    <BrandLogo
+                      surface="light"
+                      className="w-8 h-8 rounded-lg"
+                    />
                     <span className="font-headline text-title-md text-light-on-surface">
                       FinTrack AI
                     </span>
@@ -368,7 +364,7 @@ export const Header: React.FC<HeaderProps> = ({
                   <span className="px-3 font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant">
                     Language
                   </span>
-                  <div className="grid grid-cols-3 gap-1.5 rounded-xl bg-light-surface-container-low p-1">
+                  <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-light-surface-container-low p-1.5">
                     {LANGUAGES.map((item) => {
                       const active = language === item.code;
                       return (
@@ -376,13 +372,15 @@ export const Header: React.FC<HeaderProps> = ({
                           key={item.code}
                           type="button"
                           onClick={() => onLanguageChange(item.code)}
-                          className={`rounded-lg py-2 px-2 text-center font-body text-label-md transition-colors cursor-pointer ${
+                          className={`rounded-lg py-2 px-2.5 text-center font-body text-label-md transition-colors cursor-pointer ${
+                            item.code === 'EN' ? 'col-span-2' : ''
+                          } ${
                             active
-                              ? 'bg-light-surface-container-lowest text-light-on-surface font-semibold shadow-sm'
+                              ? 'bg-light-surface-container-lowest text-light-secondary font-semibold shadow-sm'
                               : 'text-light-on-surface-variant hover:text-light-on-surface'
                           }`}
                         >
-                          {item.code}
+                          {item.label}
                         </button>
                       );
                     })}
@@ -408,7 +406,7 @@ export const Header: React.FC<HeaderProps> = ({
                   <span>{copy.downloadBtn}</span>
                 </Button>
                 <p className="text-center font-body text-label-sm text-light-on-surface-variant">
-                  Free for iOS and Android · Offline ready
+                  Free to get started · Offline ready
                 </p>
               </div>
             </motion.aside>

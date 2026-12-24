@@ -15,6 +15,7 @@ import {
   useShouldReduceMotion,
   useTempoTransition,
 } from '@animate-ui/react/utils/motion';
+import { BrandLogo } from './BrandLogo';
 import {
   COMPARISON_ROWS,
   FEATURE_GRID,
@@ -36,7 +37,7 @@ import {
 interface LandingPageProps {
   language: LanguageCode;
   onNavigate: (page: PageView, sectionId?: string) => void;
-  onOpenDownload: (platform?: 'ios' | 'android') => void;
+  onOpenDownload: () => void;
 }
 
 export const LandingPage: React.FC<LandingPageProps> = ({
@@ -110,7 +111,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             className="absolute -top-36 -left-36 w-[560px] h-[560px] rounded-full blur-3xl"
             style={{
               background:
-                'radial-gradient(circle, rgba(181, 241, 57, 0.32) 0%, rgba(71, 161, 27, 0.16) 45%, transparent 72%)',
+                'radial-gradient(circle, rgba(8, 143, 89, 0.28) 0%, rgba(8, 143, 89, 0.12) 45%, transparent 72%)',
             }}
           />
           <motion.div
@@ -120,7 +121,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             className="absolute -bottom-32 -right-36 w-[600px] h-[600px] rounded-full blur-3xl"
             style={{
               background:
-                'radial-gradient(circle, rgba(71, 161, 27, 0.24) 0%, rgba(181, 241, 57, 0.22) 45%, transparent 72%)',
+                'radial-gradient(circle, rgba(8, 143, 89, 0.24) 0%, rgba(8, 143, 89, 0.14) 45%, transparent 72%)',
             }}
           />
         </div>
@@ -150,33 +151,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({
               type="button"
               hoverScale={1}
               tapScale={tokens.scale.press}
-              onClick={() => onOpenDownload('ios')}
-              className="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container cursor-pointer"
+              onClick={() => onOpenDownload()}
+              className="inline-flex items-center gap-2.5 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-body text-label-lg font-medium transition-colors duration-state-change hover:bg-light-primary-container shadow-sm cursor-pointer"
             >
-              <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
-                phone_iphone
+              <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                download
               </span>
-              <span className="text-left leading-tight">
-                <span className="block text-label-sm text-dark-on-surface-variant">
-                  Download on the
-                </span>
-                <span className="block text-label-lg text-light-on-primary">App Store</span>
-              </span>
-            </Button>
-            <Button
-              type="button"
-              hoverScale={1}
-              tapScale={tokens.scale.press}
-              onClick={() => onOpenDownload('android')}
-              className="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container cursor-pointer"
-            >
-              <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
-                play_arrow
-              </span>
-              <span className="text-left leading-tight">
-                <span className="block text-label-sm text-dark-on-surface-variant">Get it on</span>
-                <span className="block text-label-lg text-light-on-primary">Google Play</span>
-              </span>
+              <span>{copy.downloadBtn}</span>
             </Button>
           </motion.div>
 
@@ -1066,13 +1047,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             <div className="md:hidden flex flex-col divide-y divide-light-outline-variant/40">
               <div className="p-4 bg-light-surface-container-low/60 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
-                  <span className="w-8 h-8 rounded-md bg-dark-surface p-1 flex items-center justify-center shrink-0">
-                    <img
-                      src="/assets/aistudio/Futuristic_Fintech_Monojgram_Logo-Photoroom_89cb0c11.png"
-                      alt="FinTrack AI logo"
-                      className="w-full h-full object-contain"
-                    />
-                  </span>
+                  <BrandLogo
+                    surface="light"
+                    className="w-8 h-8 rounded-lg"
+                  />
                   <div>
                     <span className="block font-headline text-title-md text-light-on-surface">
                       FinTrack AI vs Legacy
@@ -1183,10 +1161,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                   <th scope="col" className="p-4 lg:p-6 bg-dark-surface text-dark-on-surface w-[36%]">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="flex items-center gap-2.5">
-                        <img
-                          src="/assets/aistudio/Futuristic_Fintech_Monojgram_Logo-Photoroom_89cb0c11.png"
-                          alt="FinTrack AI logo"
-                          className="w-8 h-8 object-contain shrink-0"
+                        <BrandLogo
+                          surface="dark"
+                          className="w-8 h-8 rounded-lg"
                         />
                         <div>
                           <span className="block font-headline text-title-md text-dark-on-surface">
@@ -1357,13 +1334,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           className="max-w-[1120px] mx-auto rounded-xl bg-light-surface-container-lowest overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch shadow-lg"
         >
           <div className="lg:col-span-6 p-8 sm:p-12 flex flex-col justify-between gap-8">
-            <span className="w-12 h-12 rounded-md bg-dark-surface p-1.5 flex items-center justify-center shadow-sm">
-              <img
-                src="/assets/aistudio/Futuristic_Fintech_Monojgram_Logo-Photoroom_89cb0c11.png"
-                alt="FinTrack AI logo"
-                className="w-full h-full object-contain"
-              />
-            </span>
+            <BrandLogo
+              surface="light"
+              className="w-12 h-12 rounded-xl"
+            />
             <div className="flex flex-col gap-3">
               <TextReveal
                 as="h2"
@@ -1382,35 +1356,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 type="button"
                 hoverScale={1}
                 tapScale={tokens.scale.press}
-                onClick={() => onOpenDownload('ios')}
-                className="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-body text-label-lg hover:bg-light-primary-container transition-colors cursor-pointer"
+                onClick={() => onOpenDownload()}
+                className="inline-flex items-center gap-2.5 rounded-full bg-light-primary text-light-on-primary px-7 py-3 font-body text-label-lg font-medium hover:bg-light-primary-container shadow-sm transition-colors cursor-pointer"
               >
-                <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
-                  phone_iphone
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  download
                 </span>
-                <span className="text-left leading-tight">
-                  <span className="block text-label-sm text-dark-on-surface-variant">
-                    Download on the
-                  </span>
-                  <span className="block text-label-lg">App Store</span>
-                </span>
-              </Button>
-              <Button
-                type="button"
-                hoverScale={1}
-                tapScale={tokens.scale.press}
-                onClick={() => onOpenDownload('android')}
-                className="inline-flex items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-body text-label-lg hover:bg-light-primary-container transition-colors cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
-                  play_arrow
-                </span>
-                <span className="text-left leading-tight">
-                  <span className="block text-label-sm text-dark-on-surface-variant">
-                    Get it on
-                  </span>
-                  <span className="block text-label-lg">Google Play</span>
-                </span>
+                <span>{copy.downloadBtn}</span>
               </Button>
             </div>
           </div>
@@ -1424,7 +1376,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             />
             <Tilt maxTilt={prefersReducedMotion ? 0 : 7} className="relative z-10">
               <TiltContent>
-                <Shine enableOnHover={!prefersReducedMotion} color="#B5F139" opacity={0.18}>
+                <Shine enableOnHover={!prefersReducedMotion} color="#088F59" opacity={0.22}>
                   <motion.div
                     initial={{ opacity: 0, y: 24, rotate: 2, scale: 0.96 }}
                     whileInView={{ opacity: 1, y: 0, rotate: 6, scale: 1 }}

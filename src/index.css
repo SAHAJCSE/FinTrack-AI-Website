@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-accent: #B5F139;
-  --color-on-accent: #1C1B1B;
-  --color-success: #47A11B;
+  --color-accent: #088F59;
+  --color-on-accent: #FFFFFF;
+  --color-success: #088F59;
   --color-on-success: #FFFFFF;
 
   --color-light-primary: #000000;
   --color-light-on-primary: #FFFFFF;
   --color-light-primary-container: #1C1B1B;
   --color-light-on-primary-container: #858383;
-  --color-light-secondary: #47A11B;
+  --color-light-secondary: #088F59;
   --color-light-on-secondary: #FFFFFF;
-  --color-light-secondary-container: #B5F139;
-  --color-light-on-secondary-container: #142E05;
+  --color-light-secondary-container: #088F59;
+  --color-light-on-secondary-container: #FFFFFF;
   --color-light-error: #BA1A1A;
   --color-light-on-error: #FFFFFF;
   --color-light-error-container: #FFDAD6;
@@ -39,10 +39,10 @@
   --color-dark-on-primary: #1C1B1B;
   --color-dark-primary-container: #111111;
   --color-dark-on-primary-container: #C4C7C7;
-  --color-dark-secondary: #B5F139;
-  --color-dark-on-secondary: #142E05;
-  --color-dark-secondary-container: #47A11B;
-  --color-dark-on-secondary-container: #F5FCE8;
+  --color-dark-secondary: #088F59;
+  --color-dark-on-secondary: #FFFFFF;
+  --color-dark-secondary-container: #066B42;
+  --color-dark-on-secondary-container: #E6F7F0;
   --color-dark-background: #141313;
   --color-dark-on-background: #E5E2E1;
   --color-dark-surface: #141313;
@@ -69,46 +69,46 @@
   --spacing-section: 48px;
   --spacing-page-margin: 32px;
 
-  --font-display: "Wix Madefor Display", sans-serif;
-  --font-headline: "Wix Madefor Display", sans-serif;
-  --font-title: "Instrument Sans", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
   --font-body: "Instrument Sans", sans-serif;
   --font-label: "Instrument Sans", sans-serif;
-  --font-mono: "Red Hat Mono", monospace;
+  --font-mono: "JetBrains Mono", monospace;
 
   --text-display-lg: 56px;
-  --text-display-lg--line-height: 62px;
-  --text-display-lg--letter-spacing: -1.5px;
-  --text-display-lg--font-weight: 600;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -1.75px;
+  --text-display-lg--font-weight: 700;
 
   --text-display-lg-mobile: 32px;
-  --text-display-lg-mobile--line-height: 38px;
-  --text-display-lg-mobile--letter-spacing: -0.75px;
-  --text-display-lg-mobile--font-weight: 600;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.9px;
+  --text-display-lg-mobile--font-weight: 700;
 
   --text-display-md: 44px;
-  --text-display-md--line-height: 50px;
-  --text-display-md--letter-spacing: -1px;
-  --text-display-md--font-weight: 600;
+  --text-display-md--line-height: 48px;
+  --text-display-md--letter-spacing: -1.25px;
+  --text-display-md--font-weight: 700;
 
   --text-display-md-mobile: 28px;
-  --text-display-md-mobile--line-height: 34px;
-  --text-display-md-mobile--letter-spacing: -0.5px;
-  --text-display-md-mobile--font-weight: 600;
+  --text-display-md-mobile--line-height: 33px;
+  --text-display-md-mobile--letter-spacing: -0.65px;
+  --text-display-md-mobile--font-weight: 700;
 
   --text-headline-lg: 32px;
-  --text-headline-lg--line-height: 38px;
-  --text-headline-lg--letter-spacing: -0.5px;
-  --text-headline-lg--font-weight: 600;
+  --text-headline-lg--line-height: 37px;
+  --text-headline-lg--letter-spacing: -0.65px;
+  --text-headline-lg--font-weight: 700;
 
   --text-headline-md: 22px;
   --text-headline-md--line-height: 28px;
-  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--letter-spacing: -0.35px;
   --text-headline-md--font-weight: 600;
 
   --text-title-md: 16px;
   --text-title-md--line-height: 22px;
-  --text-title-md--letter-spacing: -0.1px;
+  --text-title-md--letter-spacing: -0.15px;
   --text-title-md--font-weight: 600;
 
   --text-body-lg: 16px;

@@ -15,10 +15,11 @@ import {
   LOCALIZED_HERO_COPY,
 } from '../data/fintrackData';
 import { CardReveal, EASE_OUT_EXPO, TextReveal } from './MotionPrimitives';
+import { BrandLogo } from './BrandLogo';
 
 interface FaqPageProps {
   language: LanguageCode;
-  onOpenDownload: (platform?: 'ios' | 'android') => void;
+  onOpenDownload: () => void;
 }
 
 export const FaqPage: React.FC<FaqPageProps> = ({ language, onOpenDownload }) => {
@@ -201,13 +202,10 @@ export const FaqPage: React.FC<FaqPageProps> = ({ language, onOpenDownload }) =>
               className="rounded-xl bg-dark-surface text-dark-on-surface p-6 sm:p-8 flex flex-col sm:flex-row lg:flex-col items-center sm:items-center lg:items-center text-center sm:text-left lg:text-center justify-between gap-5 sm:gap-6 shadow-lg"
             >
               <div className="flex flex-col sm:flex-row lg:flex-col items-center gap-4">
-                <span className="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant/50 p-2 flex items-center justify-center shadow-sm shrink-0">
-                  <img
-                    src="/assets/aistudio/Futuristic_Fintech_Monojgram_Logo-Photoroom_89cb0c11.png"
-                    alt="FinTrack AI logo"
-                    className="w-full h-full object-contain"
-                  />
-                </span>
+                <BrandLogo
+                  surface="dark"
+                  className="w-14 h-14 rounded-xl"
+                />
                 <header className="flex flex-col items-center sm:items-start lg:items-center gap-1.5">
                   <h3 className="font-headline text-headline-md text-dark-on-surface text-balance">
                     Have total control over your finances
@@ -228,16 +226,11 @@ export const FaqPage: React.FC<FaqPageProps> = ({ language, onOpenDownload }) =>
                   Download
                 </Button>
                 <div className="flex items-center justify-center gap-2 text-dark-on-surface-variant">
-                  <span className="inline-flex items-center gap-1 rounded-full bg-dark-surface-container px-2.5 py-1">
-                    <span className="material-symbols-outlined text-label-md" aria-hidden="true">
-                      phone_iphone
-                    </span>
-                    <span className="material-symbols-outlined text-label-md" aria-hidden="true">
-                      android
-                    </span>
+                  <span className="material-symbols-outlined text-label-lg text-accent" aria-hidden="true">
+                    verified
                   </span>
                   <span className="font-body text-label-sm text-dark-on-surface-variant text-left whitespace-nowrap">
-                    Free for iOS and Android.
+                    Free to get started · Works offline
                   </span>
                 </div>
               </footer>

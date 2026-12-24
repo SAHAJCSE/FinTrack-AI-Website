@@ -19,10 +19,7 @@ import { LanguageCode, PageView } from './data/fintrackData';
 export default function App() {
   const [activePage, setActivePage] = useState<PageView>('landing');
   const [language, setLanguage] = useState<LanguageCode>('EN');
-  const [downloadModal, setDownloadModal] = useState<{
-    open: boolean;
-    platform?: 'ios' | 'android';
-  }>({ open: false });
+  const [downloadModalOpen, setDownloadModalOpen] = useState(false);
 
   const handleNavigate = useCallback(
     (page: PageView, sectionId?: string) => {
@@ -53,8 +50,8 @@ export default function App() {
     [activePage],
   );
 
-  const handleOpenDownload = useCallback((platform?: 'ios' | 'android') => {
-    setDownloadModal({ open: true, platform });
+  const handleOpenDownload = useCallback(() => {
+    setDownloadModalOpen(true);
   }, []);
 
   return (
@@ -94,9 +91,8 @@ export default function App() {
           />
 
           <DownloadModal
-            isOpen={downloadModal.open}
-            initialPlatform={downloadModal.platform}
-            onClose={() => setDownloadModal({ open: false })}
+            isOpen={downloadModalOpen}
+            onClose={() => setDownloadModalOpen(false)}
           />
         </div>
       </ScrollProgressProvider>

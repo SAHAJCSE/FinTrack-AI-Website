@@ -1,5 +1,15 @@
 export type PageView = 'landing' | 'faq';
-export type LanguageCode = 'EN' | 'ES' | 'PT';
+export type LanguageCode = 'EN' | 'HI' | 'PA' | 'TA' | 'TE' | 'KN' | 'ML';
+
+export const SUPPORTED_LANGUAGES: { code: LanguageCode; label: string }[] = [
+  { code: 'EN', label: 'English' },
+  { code: 'HI', label: 'हिन्दी' },
+  { code: 'PA', label: 'ਪੰਜਾਬੀ' },
+  { code: 'TA', label: 'தமிழ்' },
+  { code: 'TE', label: 'తెలుగు' },
+  { code: 'KN', label: 'ಕನ್ನಡ' },
+  { code: 'ML', label: 'മലയാളം' },
+];
 
 export const IMAGES = {
   heroCoupleTrip:
@@ -212,7 +222,7 @@ export const LANDING_FAQS = [
   {
     question: 'Is the app free?',
     answer:
-      'Yes! Core tracking, unlimited spaces, and 4 free AI receipt/voice logs are included for free on iOS and Android.',
+      'Yes! Core tracking, unlimited spaces, and 4 free AI receipt/voice logs are included for free.',
   },
   {
     question: 'Can I log expenses without internet while traveling?',
@@ -268,14 +278,14 @@ export const FAQ_GROUPS: FaqGroup[] = [
           'Yes—with no 4-expense daily cap, built-in AI receipt scanning, voice entry, offline mode, and one-tap Splitwise history import.',
       },
       {
-        question: 'Does the app work on iPhone and Android?',
+        question: 'Does the app work offline and sync across devices?',
         answer:
-          'Yes. FinTrack AI is available natively on both iOS (App Store) and Android (Google Play) with real-time cloud sync.',
+          'Yes. You can log expenses offline anytime, and FinTrack AI syncs automatically with real-time cloud sync when you reconnect.',
       },
       {
         question: 'What languages is FinTrack AI available in?',
         answer:
-          'FinTrack AI supports English, Spanish, Portuguese, French, German, Italian, and Japanese—including voice entry.',
+          'FinTrack AI supports English, Hindi, Punjabi, Tamil, Telugu, Kannada, and Malayalam—including voice entry.',
       },
     ],
   },
@@ -371,26 +381,70 @@ export const LOCALIZED_HERO_COPY: Record<
     howItWorksNav: 'How it works',
     faqHeading: 'Frequently asked questions about FinTrack AI',
   },
-  ES: {
-    headline: 'Finanzas con IA para presupuestos personales o viajes, en un solo lugar.',
+  HI: {
+    headline: 'व्यक्तिगत बजट या यात्रा के लिए स्मार्ट AI फाइनेंस, सब एक ही जगह।',
     subhead:
-      'Escribe un gasto, dilo en voz alta o fotografía el recibo. FinTrack AI categoriza, divide y proyecta tu saldo en 75 monedas—incluso sin conexión.',
-    downloadBtn: 'Descargar',
-    faqNav: 'Preguntas',
-    featuresNav: 'Funciones',
-    toolsNav: 'Herramientas',
-    howItWorksNav: 'Cómo funciona',
-    faqHeading: 'Preguntas frecuentes sobre FinTrack AI',
+      'खर्च टाइप करें, बोलकर जोड़ें या रसीद की फोटो लें। FinTrack AI 75 मुद्राओं में आपके बैलेंस को बांटता, वर्गीकृत और पूर्वानुमानित करता है—ऑफ़लाइन भी।',
+    downloadBtn: 'डाउनलोड',
+    faqNav: 'सवाल-जवाब',
+    featuresNav: 'फ़ीचर्स',
+    toolsNav: 'टूल्स',
+    howItWorksNav: 'यह कैसे काम करता है',
+    faqHeading: 'FinTrack AI के बारे में अक्सर पूछे जाने वाले प्रश्न',
   },
-  PT: {
-    headline: 'Finanças com IA para orçamentos individuais ou viagens, tudo em um só lugar.',
+  PA: {
+    headline: 'ਨਿੱਜੀ ਬਜਟ ਜਾਂ ਸਫ਼ਰ ਲਈ ਸਮਾਰਟ AI ਫਾਇਨਾਂਸ, ਸਭ ਕੁਝ ਇੱਕੋ ਥਾਂ ਤੇ।',
     subhead:
-      'Digite uma despesa, fale em voz alta ou fotografe o recibo. O FinTrack AI categoriza, divide e prevê seu saldo em 75 moedas—mesmo offline.',
-    downloadBtn: 'Baixar',
-    faqNav: 'FAQs',
-    featuresNav: 'Recursos',
-    toolsNav: 'Ferramentas',
-    howItWorksNav: 'Como funciona',
-    faqHeading: 'Perguntas frequentes sobre o FinTrack AI',
+      'ਖਰਚ ਲਿਖੋ, ਬੋਲ ਕੇ ਦੱਸੋ ਜਾਂ ਰਸੀਦ ਦੀ ਫੋਟੋ ਖਿੱਚੋ। FinTrack AI 75 ਮੁਦਰਾਵਾਂ ਵਿੱਚ ਤੁਹਾਡਾ ਬੈਲੰਸ ਵੰਡਦਾ, ਸ਼੍ਰੇਣੀਬੱਧ ਅਤੇ ਅੰਦਾਜ਼ਾ ਲਗਾਉਂਦਾ ਹੈ—ਆਫ਼ਲਾਈਨ ਵੀ।',
+    downloadBtn: 'ਡਾਊਨਲੋਡ',
+    faqNav: 'ਸਵਾਲ-ਜਵਾਬ',
+    featuresNav: 'ਫੀਚਰਜ਼',
+    toolsNav: 'ਟੂਲਜ਼',
+    howItWorksNav: 'ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ',
+    faqHeading: 'FinTrack AI ਬਾਰੇ ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ',
+  },
+  TA: {
+    headline: 'தனிப்பட்ட பட்ஜெட் அல்லது பயணங்களுக்கு ஸ்மார்ட் AI நிதி மேலாண்மை, ஒரே இடத்தில்.',
+    subhead:
+      'செலவைத் தட்டச்சு செய்யுங்கள், பேசிச் சொல்லுங்கள் அல்லது ரசீதைப் படம் எடுங்கள். FinTrack AI 75 நாணயங்களில் உங்கள் இருப்பை வகைப்படுத்தி, பிரித்து, கணிக்கும்—ஆஃப்லைனிலும்.',
+    downloadBtn: 'பதிவிறக்கம்',
+    faqNav: 'கேள்விகள்',
+    featuresNav: 'அம்சங்கள்',
+    toolsNav: 'கருவிகள்',
+    howItWorksNav: 'செயல்படும் விதம்',
+    faqHeading: 'FinTrack AI பற்றி அடிக்கடி கேட்கப்படும் கேள்விகள்',
+  },
+  TE: {
+    headline: 'వ్యక్తిగత బడ్జెట్ లేదా ప్రయాణాల కోసం స్మార్ట్ AI ఫైనాన్స్, అన్నీ ఒకే చోట.',
+    subhead:
+      'ఖర్చును టైప్ చేయండి, మాట్లాడి చెప్పండి లేదా రసీదు ఫోటో తీయండి. FinTrack AI 75 కరెన్సీలలో మీ బ్యాలెన్స్‌ను వర్గీకరిస్తుంది, విభజిస్తుంది మరియు అంచనా వేస్తుంది—ఆఫ్‌లైన్‌లో కూడా.',
+    downloadBtn: 'డౌన్‌లోడ్',
+    faqNav: 'ప్రశ్నలు',
+    featuresNav: 'ఫీచర్లు',
+    toolsNav: 'టూల్స్',
+    howItWorksNav: 'ఇది ఎలా పని చేస్తుంది',
+    faqHeading: 'FinTrack AI గురించి తరచుగా అడిగే ప్రశ్నలు',
+  },
+  KN: {
+    headline: 'ವೈಯಕ್ತಿಕ ಬಜೆಟ್ ಅಥವಾ ಪ್ರವಾಸಗಳಿಗಾಗಿ ಸ್ಮಾರ್ಟ್ AI ಹಣಕಾಸು, ಎಲ್ಲವೂ ಒಂದೇ ಕಡೆ.',
+    subhead:
+      'ಖರ್ಚನ್ನು ಟೈಪ್ ಮಾಡಿ, ಮಾತನಾಡಿ ತಿಳಿಸಿ ಅಥವಾ ರಸೀದಿಯ ಫೋಟೋ ತೆಗೆಯಿರಿ. FinTrack AI 75 ಕರೆನ್ಸಿಗಳಲ್ಲಿ ನಿಮ್ಮ ಬ್ಯಾಲೆನ್ಸ್ ಅನ್ನು ವರ್ಗೀಕರಿಸುತ್ತದೆ, ಹಂಚುತ್ತದೆ ಮತ್ತು ಊಹಿಸುತ್ತದೆ—ಆಫ್‌ಲೈನ್‌ನಲ್ಲೂ.',
+    downloadBtn: 'ಡೌನ್‌ಲೋಡ್',
+    faqNav: 'ಪ್ರಶ್ನೆಗಳು',
+    featuresNav: 'ವೈಶಿಷ್ಟ್ಯಗಳು',
+    toolsNav: 'ಟೂಲ್ಸ್',
+    howItWorksNav: 'ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ',
+    faqHeading: 'FinTrack AI ಬಗ್ಗೆ ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು',
+  },
+  ML: {
+    headline: 'വ്യക്തിഗത ബജറ്റിനും യാത്രകൾക്കും സ്മാർട്ട് AI ഫിനാൻസ്, എല്ലാം ഒരിടത്ത്.',
+    subhead:
+      'ചെലവ് ടൈപ്പ് ചെയ്യൂ, സംസാരിച്ചു പറയൂ അല്ലെങ്കിൽ രസീതിന്റെ ഫോട്ടോ എടുക്കൂ. FinTrack AI 75 കറൻസികളിൽ നിങ്ങളുടെ ബാലൻസ് തരംതിരിക്കുകയും വിഭജിക്കുകയും പ്രവചിക്കുകയും ചെയ്യുന്നു—ഓഫ്‌ലൈനിലും.',
+    downloadBtn: 'ഡൗൺലോഡ്',
+    faqNav: 'ചോദ്യങ്ങൾ',
+    featuresNav: 'ഫീച്ചറുകൾ',
+    toolsNav: 'ടൂളുകൾ',
+    howItWorksNav: 'ഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു',
+    faqHeading: 'FinTrack AI-നെക്കുറിച്ചുള്ള പതിവ് ചോദ്യങ്ങൾ',
   },
 };
