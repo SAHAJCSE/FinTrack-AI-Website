@@ -27,6 +27,7 @@ import {
 } from '../data/fintrackData';
 import { PhoneMockup } from './PhoneMockup';
 import { SafeImage } from './SafeImage';
+import { VoiceExpenseSimulator } from './VoiceExpenseSimulator';
 import {
   CardReveal,
   EASE_OUT_EXPO,
@@ -87,13 +88,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   const monthlyLimit = 1500;
   const usedPct = Math.min(100, Math.round((monthlySpent / monthlyLimit) * 100));
 
-  const [voiceActive, setVoiceActive] = useState(false);
   const [receiptScanned, setReceiptScanned] = useState(false);
   const [widgetSpent, setWidgetSpent] = useState(2815.3);
-
-  const handleVoiceSimulate = () => {
-    setVoiceActive((prev) => !prev);
-  };
 
   return (
     <main id="top" className="flex-1">
@@ -488,32 +484,15 @@ export const LandingPage: React.FC<LandingPageProps> = ({
               delay={0.1}
               className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-6 flex flex-col justify-between gap-5"
             >
-              <div className="relative rounded-lg overflow-hidden min-h-[240px]">
-                <SafeImage
-                  src={IMAGES.voiceEntryWoman}
-                  alt="Woman recording voice expense with FinTrack AI"
-                  className="w-full h-64 object-cover"
-                  fallbackIcon="mic"
-                  fallbackLabel="Voice Expense Entry"
-                />
-                <button
-                  type="button"
-                  onClick={handleVoiceSimulate}
-                  className="absolute inset-x-6 bottom-6 rounded-full bg-dark-surface/90 hover:bg-dark-surface text-dark-on-surface px-4 py-2.5 flex items-center justify-center gap-2 transition-colors cursor-pointer"
-                >
-                  <span
-                    className="material-symbols-outlined text-title-md text-accent"
-                    aria-hidden="true"
-                  >
-                    graphic_eq
-                  </span>
-                  <span className="font-mono text-label-md tabular-nums">
-                    {voiceActive
-                      ? 'Parsed · Groceries $180.00 (50/50 Alex)'
-                      : 'Listening · 00:04'}
-                  </span>
-                </button>
-              </div>
+              <VoiceExpenseSimulator
+                onApplyToBudget={(usdAmount) => {
+                  setMonthlySpent((prev) =>
+                    prev + usdAmount > 1480
+                      ? Number((360.4 + usdAmount).toFixed(2))
+                      : Number((prev + usdAmount).toFixed(2)),
+                  );
+                }}
+              />
               <div className="flex flex-col gap-1.5">
                 <div className="flex items-center gap-2">
                   <span
